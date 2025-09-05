@@ -1,0 +1,15 @@
+client/
+├── index.html
+├── package.json
+├── vite.config.js
+├── .env
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    ├── api.js
+    ├── pages/
+    │   ├── Login.jsx
+    │   ├── Signup.jsx
+    │   ├── Stores.jsx
+    │   ├── Admin.jsx
+    │   └── Owner.jsx

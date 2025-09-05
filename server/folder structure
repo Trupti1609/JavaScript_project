@@ -1,0 +1,24 @@
+server/
+├── package.json
+├── .env
+├── prisma/
+│   ├── schema.prisma
+│   └── seed.js
+└── src/
+    ├── index.js
+    ├── middleware/
+    │   └── auth.js
+    ├── validators/
+    │   └── index.js
+    ├── controllers/
+    │   ├── auth.js
+    │   ├── admin.js
+    │   ├── stores.js
+    │   ├── owner.js
+    │   └── user.js
+    └── routes/
+        ├── auth.js
+        ├── admin.js
+        ├── stores.js
+        ├── owner.js
+        └── user.js
